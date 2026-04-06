@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Database
+chromadb/
+data/query_history.json
+
+# App-specific
+uploads/
+folders/
+conversation_history/
+final_query_*.txt
+content_*.txt
+
+# OS
+.DS_Store
+Thumbs.db
